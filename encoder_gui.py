@@ -64,7 +64,7 @@ class EncoderGUI:
         tk.Button(row2, text="Stop", font=big, width=8, fg="white", bg="#d9534f",
                   command=self.stop_motor).grid(row=0, column=1, padx=10)
         self.live_var = tk.BooleanVar(value=True)
-        tk.Checkcheck(row2, text="Live Reading", variable=self.live_var, font=("Calibri", 14, "bold"),
+        tk.Checkbutton(row2, text="Live Reading", variable=self.live_var, font=("Calibri", 14, "bold"),
                        bg="white").grid(row=0, column=2, padx=10)
 
         row3 = tk.Frame(root, bg="white")
